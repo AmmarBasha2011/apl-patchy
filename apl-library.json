@@ -1,0 +1,20 @@
+{
+  "name": "patchy",
+  "package": "patchy",
+  "version": "1.0.0",
+  "title": "مكتبة patchy — مكتبة patchy للغة APL للغة APL",
+  "description": "مكتبة patchy للغة APL. كلمات عربية للغة APL تلف حزمة patchy.",
+  "entry": "patchy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "patchy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "patchy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-patchy"
+}
